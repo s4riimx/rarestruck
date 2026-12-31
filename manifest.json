@@ -9,9 +9,9 @@
  "categories": [
   "games"
  ],
- "background_color": "#1b0f42",
- "theme_color": "#1b0f42",
- "description": "Name something. The rarer your answer, the further your rocket flies. Free pixel-art trivia, no sign-up.",
+ "background_color": "#05060a",
+ "theme_color": "#05060a",
+ "description": "Name something. The rarer your answer, the further your rocket flies. A free space trivia game, no sign-up.",
  "icons": [
   {
    "src": "icon192.png",
