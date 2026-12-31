@@ -1,8 +1,14 @@
 {
  "name": "Rarestruck",
  "short_name": "Rarestruck",
+ "id": "./",
  "start_url": "./",
+ "scope": "./",
  "display": "standalone",
+ "orientation": "portrait",
+ "categories": [
+  "games"
+ ],
  "background_color": "#1b0f42",
  "theme_color": "#1b0f42",
  "description": "Name something. The rarer your answer, the further your rocket flies. Free pixel-art trivia, no sign-up.",
@@ -16,6 +22,12 @@
    "src": "icon512.png",
    "sizes": "512x512",
    "type": "image/png"
+  },
+  {
+   "src": "icon512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
   }
  ]
 }
