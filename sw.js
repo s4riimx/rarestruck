@@ -5,7 +5,7 @@ const put=async(q,r)=>{if(r.ok&&r.status===200){const c=await caches.open(V);awa
 // keep only the files that the newest page uses
 const tidy=async t=>{const c=await caches.open(V),g=(t.match(/game\.[0-9a-f]{8}\.js/)||[])[0];if(!g)return;const j=await c.match(g);if(!j)return;const s=t+await j.text();for(const q of await c.keys()){const n=q.url.split('/').pop();if(/^[a-z]+\.[0-9a-f]{8}\./.test(n)&&!s.includes(n))await c.delete(q)}};
 self.addEventListener('fetch',e=>{
-  const q=e.request,u=new URL(q.url);if(q.method!=='GET'||u.origin!==location.origin||!u.pathname.startsWith(new URL(registration.scope).pathname))return;
+  const q=e.request,u=new URL(q.url);if(q.method!=='GET'||u.origin!==location.origin||!u.pathname.startsWith(new URL(registration.scope).pathname)||u.pathname.includes('/web/'))return;
   if(q.mode==='navigate')return e.respondWith((async()=>{
     const c=await caches.open(V),old=await c.match('./');
     try{
