@@ -1,0 +1,5 @@
+# Netlify only hosts the small front page in web/. Game updates come from GitHub Pages, so they do not need a new deploy here.
+[build]
+  publish = "web"
+  command = ""
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- web netlify.toml"
