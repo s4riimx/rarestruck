@@ -19,7 +19,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black">
-<script defer src="game.eb571612.js" onerror="document.getElementById('rand').textContent='Tap to retry';document.getElementById('rand').onclick=()=>location.reload()"></script>
+<script defer src="game.a100c7c5.js" onerror="document.getElementById('rand').textContent='Tap to retry';document.getElementById('rand').onclick=()=>location.reload()"></script>
 <style>
 @font-face{font-family:"Rarestruck Pixel";src:url(font.509461c1.woff) format("woff");font-weight:200 800;font-display:block}
 :root{color-scheme:dark;--p:2.5px;--ink:#2a1408;--w:#fff6e2;--dim:#cdbda6;--c:#fff6e2;--acc:#ffc24a;--bg:#1b1220;--edge:#0c070e;--lit:#4a3348;--f:"Rarestruck Pixel","Courier New",monospace}
@@ -47,7 +47,7 @@ header button{width:38px;height:38px;display:grid;place-items:center;flex:none}h
 #n{flex:1;display:flex;align-items:center;font-size:18px;text-shadow:0 2px 0 #000}#n i{flex:0 1 20px;height:10px;margin-right:3px;background:#0c070ecc;box-shadow:inset 0 0 0 2px #0c070e}#n i.on{background:var(--w)}#n i.got{background:var(--c)}#n i.bad{background:#6b5a6e}#n i.gap{opacity:.45}
 #pts{font-size:20px;padding:5px 12px;color:var(--acc)}
 /* first screen */
-.title{text-align:center;margin-top:min(0px,calc(4vh - 30px))}h1{line-height:0}#lg{width:calc(var(--p)*127);max-width:100%;animation:drop .5s steps(8) both}@keyframes drop{from{transform:translateY(-140%)}80%{transform:translateY(6%)}}
+.title{text-align:center;margin-top:min(0px,calc(4vh - 30px))}h1{line-height:0}#lg{width:calc(var(--p)*127);max-width:100%;animation:drop .5s cubic-bezier(.2,.9,.25,1.15) both}@keyframes drop{from{transform:translateY(-140%)}80%{transform:translateY(6%)}}
 #how{justify-self:center;text-align:center;margin:0 auto 12px;text-wrap:balance;font-size:18px;text-shadow:2px 0 0 #1c0e14,-2px 0 0 #1c0e14,0 2px 0 #1c0e14,0 -2px 0 #1c0e14,2px 2px 0 #1c0e14,-2px 2px 0 #1c0e14}#how b{color:var(--acc);font-weight:400}
 .dock{margin-top:auto;display:grid}#rand{min-height:62px;font-size:30px;display:flex;align-items:center;justify-content:center;gap:10px}#rand svg{width:24px;height:24px}
 #set{justify-self:center;min-height:38px;padding:0 14px;margin:8px 0;font-size:16px;color:#f0e2ca}#set::after{content:"";display:inline-block;width:8px;height:4px;margin:0 0 3px 9px;background:linear-gradient(currentColor 0 0) 0 0/8px 2px no-repeat,linear-gradient(currentColor 0 0) 2px 2px/4px 2px no-repeat}#set[aria-expanded=true]::after{transform:scaleY(-1)}
@@ -76,11 +76,11 @@ nav{display:grid;grid-template-columns:1fr 1fr;gap:4px}nav button{min-height:56p
 #find{margin-top:auto;text-align:center;padding-bottom:18px}.word{line-height:1.05;overflow-wrap:break-word}
 .tag{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:9px;color:var(--c)}.tag .ic{display:none}.tag span{font-size:clamp(36px,12vw,48px);line-height:1}.tag.no span{font-size:22px}
 .say{font-size:18px;margin-top:9px;color:#f3e6cf}.say b{font-weight:400;color:var(--c);font-size:28px;margin-right:9px}.bon{font-size:18px;margin-top:6px}.fix{display:block;margin-top:6px}
-.in{animation:up .3s steps(5) both}@keyframes up{from{opacity:0;transform:translateY(16px)}}.tag.in span{animation:card .32s steps(6) both;animation-delay:inherit}@keyframes card{0%{opacity:0;transform:scale(2.400)}60%{opacity:1;transform:scale(.92)}100%{transform:none}}
-#res{display:flex;gap:4px;justify-content:center;animation:up .3s steps(5) both}#res .b2{line-height:1.1;flex:none;white-space:nowrap}#next{flex:0 1 190px}#melt small{display:block;font-size:15px;color:#ff9c8a}
+.in{animation:up .3s cubic-bezier(.2,.9,.25,1.15) both}@keyframes up{from{opacity:0;transform:translateY(16px)}}.tag.in span{animation:card .32s cubic-bezier(.2,.9,.25,1.15) both;animation-delay:inherit}@keyframes card{0%{opacity:0;transform:scale(2.400)}60%{opacity:1;transform:scale(.92)}100%{transform:none}}
+#res{display:flex;gap:4px;justify-content:center;animation:up .3s cubic-bezier(.2,.9,.25,1.15) both}#res .b2{line-height:1.1;flex:none;white-space:nowrap}#next{flex:0 1 190px}#melt small{display:block;font-size:15px;color:#ff9c8a}
 /* results */
 #top{text-align:center}#total{font-size:clamp(78px,25vw,108px);line-height:.95;color:var(--acc)}#type,#mode{font-size:18px;color:#f3e6cf}#vs{color:var(--acc);margin-top:4px}#vs:empty{display:none}
-#bars{display:flex;align-items:flex-end;justify-content:center;gap:6px;height:clamp(74px,14vh,112px);margin:12px 0 14px}#bars div{flex:1;max-width:38px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}#bars .ic{width:min(100%,28px);margin-bottom:5px}#bars i{display:block;width:100%;background:var(--c);box-shadow:inset 0 3px 0 #ffffff80,inset 0 -3px 0 #0000004d,0 0 0 2px #150a14;transform-origin:bottom;animation:grow .4s steps(8) both}@keyframes grow{from{transform:scaleY(0)}}
+#bars{display:flex;align-items:flex-end;justify-content:center;gap:6px;height:clamp(74px,14vh,112px);margin:12px 0 14px}#bars div{flex:1;max-width:38px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%}#bars .ic{width:min(100%,28px);margin-bottom:5px}#bars i{display:block;width:100%;background:var(--c);box-shadow:inset 0 3px 0 #ffffff80,inset 0 -3px 0 #0000004d,0 0 0 2px #150a14;transform-origin:bottom;animation:grow .4s cubic-bezier(.2,.9,.25,1.15) both}@keyframes grow{from{transform:scaleY(0)}}
 #nx{text-align:left;padding:10px 13px;margin-bottom:8px;line-height:1.2;display:flex;justify-content:space-between;align-items:center;gap:12px}#nx b{font-weight:400;display:block}#nx small{display:block}#nx.won b{color:var(--acc)}#nx em{font-style:normal;border-bottom:2px solid;flex:none}#nx:disabled{cursor:default;color:inherit}
 #act{display:grid;gap:4px}#rows{display:grid;gap:4px;padding-top:12px}
 #rows>div{display:grid;grid-template-columns:33px minmax(0,1fr) auto;gap:12px;align-items:center;line-height:1.2;padding:10px 13px 10px 10px}#rows .ic{width:33px}#rows b{font-weight:400;overflow-wrap:anywhere}#rows small{display:block}#rows>div>span:last-child{color:var(--c);font-size:22px}.miss .ic{opacity:.3}.miss b{color:var(--dim)}
